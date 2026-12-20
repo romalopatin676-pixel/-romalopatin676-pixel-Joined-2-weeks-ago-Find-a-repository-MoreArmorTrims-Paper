@@ -1,0 +1,6 @@
+name: MoreArmorTrimsPaper
+version: 1.0.0
+main: net.masik.morearmortrims.paper.MoreArmorTrimsPaper
+api-version: '26.2'
+author: OpenAI
+description: Paper port helper for More Armor Trims 1.5.4-26.2
