@@ -2,6 +2,7 @@ package net.masik.morearmortrims.paper;
 
 import java.util.*;
 import org.bukkit.*;
+import org.bukkit.block.Biome;
 import org.bukkit.block.Block;
 import org.bukkit.block.data.type.CreakingHeart;
 import org.bukkit.enchantments.Enchantment;
